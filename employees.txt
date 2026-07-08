@@ -1,0 +1,12 @@
+101,Rahul Sharma,HR,35000
+102,Anjali Reddy,IT,45000
+103,Kiran Kumar,Finance,50000
+104,Priya Singh,Testing,42000
+105,Ram Krishna,Sales,38000
+106,Sneha Patel,Marketing,46000
+107,Vikram Rao,Development,55000
+108,Divya Gupta,Support,39000
+109,Arjun Varma,Admin,41000
+110,Meena Joshi,Accounts,47000
+101,Rohit kumar,HR,30000
+111,,IT,45000
